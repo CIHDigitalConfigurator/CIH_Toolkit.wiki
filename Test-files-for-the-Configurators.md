@@ -4,7 +4,9 @@ In order of usage:
 
 - Specification definition script
 - Module 3 script
-- 
+- Module 4 script
+- "Kit-of-parts" definition script
+- Sub-assembly script
 
 ## Specification definition script
 
@@ -40,4 +42,16 @@ Given input _Reference Elements_ and Zone specifications, returns the "Applied" 
 
 ![image](https://user-images.githubusercontent.com/6352844/110131141-c019ab80-7dc1-11eb-9d7b-88e7a11acc6d.png)
 
+## Kit-of-parts definition script
+
+Allows to parametrically define the objects composing a certain Kit of parts.
+
+The scripts defines objects of type `Beam`, `Column` and `Floor` for the entire building, for each material (Concrete, Steel, Timber).
+
+Please note that the interactive UI control of the elements is offered only for Steel Beams and Columns.
+
+![image](https://user-images.githubusercontent.com/6352844/110134120-f6a4f580-7dc4-11eb-8484-211191be199c.png)
+
+
+## Sub-assembly script
 
