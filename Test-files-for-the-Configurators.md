@@ -44,10 +44,10 @@ Given input _Reference Elements_ and Zone specifications, returns the "Applied" 
 
 ## Kit-of-parts definition script
 
-Allows to parametrically define the objects composing a certain Kit of parts.
+This scripts takes input geometries, as designed by engineers/architects/others,
+and uses them to define Beam, Column and Floor objects. These will become the kit-of-parts.
 
-The scripts defines objects of type `Beam`, `Column` and `Floor` for the entire building, for each material (Concrete, Steel, Timber).
-
+Additionally, this particular scripts allows to parametrically and interactively define certain properties of those objects (e.g. their cross sections).  
 Please note that the interactive UI control of the elements is offered only for Steel Beams and Columns.
 
 ![image](https://user-images.githubusercontent.com/6352844/110134120-f6a4f580-7dc4-11eb-8484-211191be199c.png)
