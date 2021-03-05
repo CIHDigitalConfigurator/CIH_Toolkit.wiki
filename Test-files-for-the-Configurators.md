@@ -55,3 +55,13 @@ Please note that the interactive UI control of the elements is offered only for 
 
 ## Sub-assembly script
 
+Given the inputs:
+- Kit-of-parts objects
+- All specifications that should be verified ("applied" or "non-applied")
+
+this scripts _Verifies_ the input objects using the given specifications.  
+Results are returned and displayed on the screen.
+
+[`\0.10 Digital Configurator\WP5 Reference Implementation\5.7 Implementation\04_Sub Assembly Configurators\SubAssemblyConfigurator_building.gh`](https://mottmac.sharepoint.com/:u:/r/sites/PlatformDesignProgramme/Shared%20Documents/0.10%20Digital%20Configurator/WP5%20Reference%20Implementation/5.7%20Implementation/04_Sub%20Assembly%20Configurators/SubAssemblyConfigurator_building.gh?csf=1&web=1&e=DmuTAz)
+
+![image](https://user-images.githubusercontent.com/6352844/110137101-5fda3800-7dc8-11eb-8e08-5194b1f5b29d.png)
