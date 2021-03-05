@@ -2,11 +2,12 @@
 
 In order of usage:
 
-- Specification definition script
-- Module 3 script
-- Module 4 script
-- "Kit-of-parts" definition script
-- Sub-assembly script
+* [Specification definition script](#specification-definition-script)
+* [Module 3 - Material Reference Elements](#module-3---material-reference-elements)
+* [Module 4 - &quot;Applied&quot; spatial specifications](#module-4---applied-spatial-specifications)
+* [Kit-of-parts definition script](#kit-of-parts-definition-script)
+* [Sub-assembly script](#sub-assembly-script)
+
 
 ## Specification definition script
 
