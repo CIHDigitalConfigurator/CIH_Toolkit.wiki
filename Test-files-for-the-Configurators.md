@@ -50,6 +50,9 @@ and uses them to define Beam, Column and Floor objects. These will become the ki
 Additionally, this particular scripts allows to parametrically and interactively define certain properties of those objects (e.g. their cross sections).  
 Please note that the interactive UI control of the elements is offered only for Steel Beams and Columns.
 
+[`\0.10 Digital Configurator\WP5 Reference Implementation\5.7 Implementation\02_Design Configurators\KitOfPartsDefinition.gh`](
+https://mottmac.sharepoint.com/:u:/r/sites/PlatformDesignProgramme/Shared%20Documents/0.10%20Digital%20Configurator/WP5%20Reference%20Implementation/5.7%20Implementation/02_Design%20Configurators/KitOfPartsDefinition.gh?csf=1&web=1&e=OV3mEV)
+
 ![image](https://user-images.githubusercontent.com/6352844/110134120-f6a4f580-7dc4-11eb-8484-211191be199c.png)
 
 
