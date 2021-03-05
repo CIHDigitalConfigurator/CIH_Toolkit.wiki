@@ -32,6 +32,9 @@ The script currently simulates the creation of the reference elements. The logic
 
 Given input _Reference Elements_ and Zone specifications, returns the "Applied" spatial specifications.
 
+[`\0.10 Digital Configurator\WP5 Reference Implementation\5.7 Implementation\02_Design Configurators\chapter4.gh`](https://mottmac.sharepoint.com/:u:/r/sites/PlatformDesignProgramme/Shared%20Documents/0.10%20Digital%20Configurator/WP5%20Reference%20Implementation/5.7%20Implementation/02_Design%20Configurators/chapter4.gh?csf=1&web=1&e=xDloyc)
+
+
 ![image](https://user-images.githubusercontent.com/6352844/110131141-c019ab80-7dc1-11eb-9d7b-88e7a11acc6d.png)
 
 
